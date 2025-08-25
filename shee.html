@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My New Song - [Song Title]</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    /* Menu bar */
+    nav {
+      background: #222;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    /* Hero section */
+    .hero-section {
+      background: linear-gradient(to right, #ff0057, #00d4ff);
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #fff;
+      color: #000;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Sections */
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .album-cover img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 15px;
+    }
+
+    .artist-profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    /* Tickets section */
+    .tickets-section {
+      text-align: center;
+      padding: 60px 20px;
+      background: #1c1c1c;
+    }
+
+    .tickets-section h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .countdown {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .buy-btn {
+      padding: 12px 25px;
+      background: #00d4ff;
+      color: #000;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Upcoming Tours */
+    .tours-section {
+      padding: 60px 20px;
+      background: #181818;
+    }
+
+    .tours-section h3 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .tour-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .tour-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .tour-info {
+      font-size: 16px;
+    }
+
+    .tour-btn {
+      padding: 10px 20px;
+      background: #ff0057;
+      color: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      font-size: 14px;
+    }
+
+    /* Modal Popup */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: #222;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .modal-content h3 {
+      margin-bottom: 15px;
+    }
+
+    .modal-buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .modal-btn {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .confirm-btn {
+      background: #00d4ff;
+      color: #000;
+    }
+
+    .close-btn {
+      background: #ff0057;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu bar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#lyrics">Lyrics</a></li>
+      <li><a href="#tickets">Tickets</a></li>
+      <li><a href="#tours">Tours</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-section" id="home">
+    <div class="hero-content">
+      <h1>[Your Artist Name]</h1>
+      <h2>New Single: "[Song Title]"</h2>
+      <p>Listen, download, and share!</p>
+
+      <!-- Audio Player -->
+      <audio controls>
+        <source src="mysong.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+      <br>
+      <a href="mysong.mp3" class="download-btn" download>Download Song</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Album Section -->
+    <section class="album-section" id="about">
+      <div class="container">
+        <div class="album-cover">
+          <img src="images/album-cover.jpg" alt="Album Cover for [Song Title]">
+        </div>
+        <div class="artist-info">
+          <h3>About the Artist</h3>
+          <div class="artist-profile">
+            <img src="images/profile.jpg" alt="[Your Artist Name]">
+            <p>[A short bio about you, the artist. Talk about your inspiration for the song, your musical journey, etc.]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lyrics Section -->
+    <section class="lyrics-section" id="lyrics">
+      <div class="container">
+        <h3>Lyrics</h3>
+        <div class="lyrics-box">
+          <pre>[Paste your song lyrics here. Use line breaks to format them correctly.]</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section class="tickets-section" id="tickets">
+      <h3>Upcoming Event</h3>
+      <p class="countdown" id="countdown">Event starts in: --d --h --m --s</p>
+      <button class="buy-btn" onclick="openModal('Main Event', 50, '[Link to ticket purchase page]')">Buy Ticket</button>
+    </section>
+
+    <!-- Upcoming Tours Section -->
+    <section class="tours-section" id="tours">
+      <h3>Upcoming Tours</h3>
+      <div class="tour-list">
+        <div class="tour-item">
+          <div class="tour-info">📍 Lagos, Nigeria — Jan 15, 2026</div>
+          <button class="tour-btn" onclick="openModal('Lagos Concert', 35, '[Link to Lagos tickets]')">Buy Ticket</button>
+        </div>
+        <div class="tour-item">
+          <div class="tour-info">📍 London, UK — Feb 10, 2026</div>
+          <button class="tour-btn" onclick="openModal('London Concert', 45, '[Link to London tickets]')">Buy Ticket</button>
+        </div>
+        <div class="tour-item">
+          <div class="tour-info">📍 New York, USA — Mar 5, 2026</div>
+          <button class="tour-btn" onclick="openModal('New York Concert', 55, '[Link to New York tickets]')">Buy Ticket</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 [Your Artist Name]. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Popup -->
+  <div class="modal" id="ticketModal">
+    <div class="modal-content">
+      <h3 id="modalTitle">Event</h3>
+      <p id="modalPrice">Price: $--</p>
+      <div class="modal-buttons">
+        <button class="modal-btn close-btn" onclick="closeModal()">Cancel</button>
+        <button class="modal-btn confirm-btn" id="confirmBtn">Proceed</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    // Countdown Script
+    const eventDate = new Date("2025-12-31T20:00:00").getTime();
+    const countdownFunc = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+
+      if (distance < 0) {
+        document.getElementById("countdown").innerHTML = "The event has started!";
+        clearInterval(countdownFunc);
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("countdown").innerHTML =
+        `Event starts in: ${days}d ${hours}h ${minutes}m ${seconds}s`;
+    }, 1000);
+
+    // Ticket Modal
+    function openModal(eventName, price, link) {
+      document.getElementById("modalTitle").innerText = eventName;
+      document.getElementById("modalPrice").innerText = "Price: $" + price;
+      const confirmBtn = document.getElementById("confirmBtn");
+      confirmBtn.onclick = () => {
+        window.location.href = link;
+      };
+      document.getElementById("ticketModal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("ticketModal").style.display = "none";
+    }
+
+    // Close modal if clicked outside
+    window.onclick = function(event) {
+      const modal = document.getElementById("ticketModal");
+      if (event.target === modal) {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>

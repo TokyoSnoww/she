@@ -1,0 +1,183 @@
+/* --- Global Styles --- */
+/* Import a modern, readable font from Google Fonts */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #0d0d0d; /* Darker background for contrast */
+    color: #fff;
+    transition: background-color 0.5s ease;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1518051870910-a46e30d9db16?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 150px 20px;
+    border-bottom: 3px solid #ff00ff; /* Vibrant magenta border */
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content hgroup p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    font-weight: 300;
+    margin: 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 5em; /* Larger heading */
+    margin: 0;
+    font-weight: 700;
+    color: #ff00ff; /* Bright magenta */
+    text-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff, 0 0 40px #ff00ff;
+    animation: pulse 2s infinite alternate;
+}
+
+.hero-content h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em; /* Larger sub-heading */
+    font-weight: 600;
+    margin-top: 5px;
+    color: #00ff80;
+    text-shadow: 0 0 10px #00ff80, 0 0 20px #00ff80;
+    animation: fadeIn 2s ease-in-out 0.5s both;
+}
+
+.download-btn {
+    display: inline-block;
+    background-color: transparent;
+    color: #fff;
+    padding: 20px 50px; /* Larger button */
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-top: 50px;
+    border: 3px solid #ff00ff;
+    box-shadow: 0 0 20px #ff00ff;
+    transition: all 0.3s ease-in-out;
+}
+
+.download-btn:hover {
+    background-color: #ff00ff;
+    color: #000;
+    box-shadow: 0 0 30px #ff00ff, 0 0 60px #ff00ff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* --- Content Sections --- */
+.album-and-artist,
+.lyrics-section {
+    padding: 80px 0;
+    background-color: #080808; /* Darker sections */
+}
+
+.content-box {
+    background-color: #111;
+    padding: 50px; /* More padding */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.1);
+    border: 1px solid #ff00ff1a;
+    transition: transform 0.3s ease-in-out;
+}
+
+.content-box:hover {
+    transform: translateY(-10px);
+}
+
+.album-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 80px;
+}
+
+.album-cover {
+    width: 350px;
+    height: 350px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 0 15px #00ffff, 0 0 25px #00ffff; /* Brighter glow */
+    border: 3px solid #00ffff4d;
+    transition: transform 0.3s ease-in-out;
+}
+
+.album-cover:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 0 25px #00ffff, 0 0 40px #00ffff;
+}
+
+.artist-details h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    color: #00ff80;
+    margin-top: 0;
+    text-shadow: 0 0 10px #00ff80;
+}
+
+.artist-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.artist-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff00ff;
+    box-shadow: 0 0 12px #ff00ff;
+}
+
+/* --- Lyrics Section --- */
+.lyrics-section h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    margin-bottom: 20px;
+}
+
+.lyrics-text {
+    background-color: #050505;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 255, 128, 0.2);
+    border: 1px solid #00ff801a;
+}
+
+.lyrics-text pre {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    white-space: pre-wrap;
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #eee;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #080808;
+    color: #555;
+}
+    

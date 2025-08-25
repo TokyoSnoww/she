@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Artist Name] - New Song</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    /* Menu bar */
+    nav {
+      background: #222;
+      padding: 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    /* Hero section */
+    .hero-section {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2") center/cover no-repeat;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .download-btn, .ticket-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 15px;
+      background: #f39c12;
+      color: #fff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .download-btn:hover, .ticket-btn:hover {
+      background: #d35400;
+    }
+
+    /* Slideshow */
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      margin: auto;
+      overflow: hidden;
+    }
+    .slides {
+      display: none;
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    /* Countdown */
+    .countdown {
+      text-align: center;
+      margin: 2rem 0;
+      font-size: 1.5rem;
+      background: #222;
+      padding: 1rem;
+      border-radius: 10px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Sections */
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 2rem 0;
+    }
+    .album-section, .lyrics-section, .tour-section {
+      margin: 3rem 0;
+    }
+    .album-cover img, .artist-profile img {
+      max-width: 200px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    /* Tours */
+    .tour-card {
+      background: #222;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 15px;
+      text-align: center;
+      display: inline-block;
+      width: 250px;
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+    }
+    .modal-content {
+      background: #333;
+      margin: 15% auto;
+      padding: 20px;
+      border-radius: 15px;
+      width: 300px;
+      text-align: center;
+    }
+    .modal-content h2 {
+      margin-top: 0;
+    }
+    .close {
+      float: right;
+      font-size: 24px;
+      cursor: pointer;
+      color: #f39c12;
+    }
+
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#album">Album</a>
+    <a href="#lyrics">Lyrics</a>
+    <a href="#tours">Tours</a>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-section" id="home">
+    <div class="hero-content">
+      <h1>[Snoww]</h1>
+      <h2>New Single: "[Adrenalin]"</h2>
+      <p>Listen, download, and share!</p>
+      <a href="mysong.mp3" class="download-btn" download>Download Song</a>
+      <br><br>
+      <!-- Audio Player -->
+      <audio controls>
+        <source src="mysong.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </header>
+
+  <!-- Slideshow -->
+  <div class="slideshow-container">
+    <img class="slides" src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29" alt="Slide 1">
+    <img class="slides" src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="Slide 2">
+    <img class="slides" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" alt="Slide 3">
+  </div>
+
+  <!-- Countdown -->
+  <div class="countdown">
+    Upcoming Event Countdown: <span id="countdown"></span>
+  </div>
+
+  <!-- Album Section -->
+  <section class="album-section container" id="album">
+    <div class="album-cover">
+      <img src="Adrenalin Energy in Gold and Blue.png" alt="Album Cover">
+    </div>
+    <div class="artist-info">
+      <h3>About the Artist</h3>
+      <div class="artist-profile">
+        
+        <p>Snoww is an anonymous upcoming singer/songwriter. She creates songs in different genres like EDM and pop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lyrics -->
+  <section class="lyrics-section container" id="lyrics">
+    <h3>Lyrics</h3>
+    <div class="lyrics-box">
+      <pre>[Young blood thinks there's always tomorrow
+I miss your touch on nights when I'm hollow
+I know you crossed a bridge that I can't follow
+Since the love that you left is all that I get
+I want you to know that
+If I can't be close to you
+I'll settle for the ghost of you
+I miss you more than life (more than life)
+And if you can't be next to me
+Your memory is ecstasy
+I miss you more than life
+I miss you more than life
+Young blood thinks there's always tomorrow (whoo!)
+I need more time but time can't be borrowed
+I'd leave it all behind if I could follow
+Since the love that you left is all that I get
+I want you to know that
+If I can't be close to you
+I'll settle for the ghost of you
+I miss you more than life (yeah)
+And if you can't be next to me
+Your memory is ecstasy (whoa)
+I miss you more than life
+I miss you more than life
+Whoa, na, na-na
+More than life, oh
+So if I can't get close to you
+I'll settle for the ghost of you
+I miss you more than life
+And if you can't be next to me
+Your memory is ecstasy
+I miss you more than life
+I miss you more than life]</pre>
+    </div>
+  </section>
+
+  <!-- Tours -->
+  <section class="tour-section container" id="tours">
+    <h3>Upcoming Tours</h3>
+    <div class="tour-card">
+      <h3>Lagos Concert</h3>
+      <p>Date: December 25, 2025</p>
+      <p>Location: Lagos, Nigeria</p>
+      <a class="ticket-btn" onclick="openModal('$50', 'https://www.paypal.com/checkout?token=EXAMPLE')">Buy Ticket</a>
+    </div>
+    <div class="tour-card">
+      <h3>Abuja Concert</h3>
+      <p>Date: January 10, 2026</p>
+      <p>Location: Abuja, Nigeria</p>
+      <a class="ticket-btn" onclick="openModal('$40', 'https://flutterwave.com/pay/yourcheckoutid')">Buy Ticket</a>
+    </div>
+  </section>
+
+  <!-- Ticket Modal -->
+  <div id="ticketModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Ticket Information</h2>
+      <p class="price" id="ticketPrice"></p>
+      <a id="buyLink" href="#" target="_blank" class="download-btn">Proceed to Buy</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 [Snoww]. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    // Slideshow
+    let slideIndex = 0;
+    function showSlides() {
+      let slides = document.getElementsByClassName("slides");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex-1].style.display = "block";
+      setTimeout(showSlides, 3000); // Change image every 3s
+    }
+    showSlides();
+
+    // Countdown
+    let eventDate = new Date("Dec 25, 2025 20:00:00").getTime();
+    let x = setInterval(function() {
+      let now = new Date().getTime();
+      let distance = eventDate - now;
+      let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("countdown").innerHTML =
+        days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+      if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML = "Event Started!";
+      }
+    }, 1000);
+
+    // Modal
+    function openModal(price, link) {
+      document.getElementById("ticketModal").style.display = "block";
+      document.getElementById("ticketPrice").innerText = "Price: " + price;
+      document.getElementById("buyLink").href = link;
+    }
+    function closeModal() {
+      document.getElementById("ticketModal").style.display = "none";
+    }
+    window.onclick = function(event) {
+      let modal = document.getElementById("ticketModal");
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
